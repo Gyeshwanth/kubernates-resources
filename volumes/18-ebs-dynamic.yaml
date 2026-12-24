@@ -6,7 +6,6 @@ spec:
   accessModes:
     - ReadWriteOnce
   storageClassName: roboshop-ebs
-
   resources:
     requests:
       storage: 4Gi
@@ -28,4 +27,4 @@ spec:
   volumes:
     - name: persistent-storage
       persistentVolumeClaim:
-        claimName: eb-dynamic
+        claimName: ebs-dynamic
