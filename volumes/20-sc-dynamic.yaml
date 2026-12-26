@@ -1,0 +1,12 @@
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: efs-sc
+provisioner: efs.csi.aws.com
+parameters:
+  provisioningMode: efs-ap
+  fileSystemId: fs-0f1fe3884c68b8006 # Replace with your EFS File System ID
+  directoryPerms: "700"
+  gidRangeStart: "1000" # Optional
+  gidRangeEnd: "2000"   # Optional
+  basePath: "/dynamic_provisioning" # Optional
