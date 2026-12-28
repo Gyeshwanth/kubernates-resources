@@ -10,5 +10,6 @@ spec:
       image: nginx
       imagePullPolicy: Always
   nodeSelector:
+     disktype: ssd
 
 
